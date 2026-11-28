@@ -2,7 +2,9 @@
 
 [Follow the vehicle and job walkthrough](../docs/vehicles-and-jobs.md) to read these requests alongside a dispatch scenario.
 
-Both examples use synthetic orders and travel times, with the travel matrix
+[Supplier-to-store transfer](supplier-to-store.json) has a saved Dubai road matrix. [Follow the shipment and travel matrix walkthrough](../docs/shipments-and-travel-matrices.md).
+
+The two mixed-fleet examples below use synthetic orders and travel times, with the travel matrix
 included in the JSON. They model actual operational constraints without
 requiring a map service. To explore plans on real roads, use the public
 [Dubai](https://bunny-dubai-500-shipments.nexaops.org/) or

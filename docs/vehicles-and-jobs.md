@@ -104,6 +104,8 @@ For a branch transfer, put the load on the **shipment** as `amount`. In the samp
 
 Bunny can assign pickup 201 at site 4 and delivery 202 at site 5 to the refrigerated van. The load occupies space only between those two visits. If no vehicle can take the transfer, both legs appear in the unassigned list. Two independent jobs would lose the link that tells dispatch these are the same goods.
 
+[Work through a complete supplier-to-store transfer, including how to build its travel matrix](shipments-and-travel-matrices.md).
+
 ## 6. Run both mornings and read the plan
 
 [Activate Bunny](../distribution/ACTIVATION.md), then save [mixed-fleet.json](../examples/mixed-fleet.json) and [van-unavailable.json](../examples/van-unavailable.json) alongside the executable. In that folder run the following commands. On Windows PowerShell, use `.\bunny.exe` in place of `./bunny`.

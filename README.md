@@ -25,6 +25,8 @@ To evaluate a plan against your current operation, start with the same orders, v
 
 [Walk through a morning dispatch, from vehicle capacities and job windows to the finished route](docs/vehicles-and-jobs.md).
 
+[Run a supplier-to-store transfer and see how road times become pickup and delivery appointments](docs/shipments-and-travel-matrices.md).
+
 ## See a dispatch day on the map
 
 We gave Bunny **500 fictional parcel orders and 50 available vans in each city**, using actual road networks. Open either map, select a van and zoom in to follow its stops.

@@ -6,6 +6,8 @@ available. A shipment is two task legs for size limits.
 
 For worked examples of each field, [plan a morning distribution run](vehicles-and-jobs.md).
 
+For paired pickups and deliveries, [build and run a shipment with a road travel matrix](shipments-and-travel-matrices.md).
+
 ## JSON input
 
 | Section | Fields | Meaning |
