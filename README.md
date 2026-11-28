@@ -23,6 +23,8 @@ Bunny helps distributors, retailers and third-party logistics providers answer t
 
 To evaluate a plan against your current operation, start with the same orders, vehicles and road data. Check which priority orders each plan covers, then compare vehicles used and modeled transport cost at comparable coverage.
 
+[Walk through a morning dispatch, from vehicle capacities and job windows to the finished route](docs/vehicles-and-jobs.md).
+
 ## See a dispatch day on the map
 
 We gave Bunny **500 fictional parcel orders and 50 available vans in each city**, using actual road networks. Open either map, select a van and zoom in to follow its stops.

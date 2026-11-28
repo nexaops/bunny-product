@@ -4,6 +4,8 @@ The tables describe the target customer CLI. Your access policy may cap the
 number of tasks, vehicles and dimensions or the effort, threads and time
 available. A shipment is two task legs for size limits.
 
+For worked examples of each field, [plan a morning distribution run](vehicles-and-jobs.md).
+
 ## JSON input
 
 | Section | Fields | Meaning |

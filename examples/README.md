@@ -1,5 +1,7 @@
 # Try a delivery scenario
 
+[Follow the vehicle and job walkthrough](../docs/vehicles-and-jobs.md) to read these requests alongside a dispatch scenario.
+
 Both examples use synthetic orders and travel times, with the travel matrix
 included in the JSON. They model actual operational constraints without
 requiring a map service. To explore plans on real roads, use the public
