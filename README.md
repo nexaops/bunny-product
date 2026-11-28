@@ -27,6 +27,8 @@ To evaluate a plan against your current operation, start with the same orders, v
 
 [Run a supplier-to-store transfer and see how road times become pickup and delivery appointments](docs/shipments-and-travel-matrices.md).
 
+[Start with three map pins and plan the same transfer using OSRM road times](docs/coordinates-to-osrm.md).
+
 ## See a dispatch day on the map
 
 We gave Bunny **500 fictional parcel orders and 50 available vans in each city**, using actual road networks. Open either map, select a van and zoom in to follow its stops.

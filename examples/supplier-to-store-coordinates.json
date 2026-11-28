@@ -1,0 +1,18 @@
+{
+  "vehicles": [{
+    "id": 11, "description": "Chilled distribution van", "profile": "car",
+    "start": [55.2414, 25.1447], "end": [55.2414, 25.1447], "capacity": [12, 240], "skills": [2],
+    "time_window": [28800, 39600]
+  }],
+  "shipments": [{
+    "amount": [8, 160], "skills": [2], "priority": 5,
+    "pickup": {
+      "id": 201, "description": "Collect eight chilled dairy totes",
+      "location": [55.321504, 25.259475], "time_windows": [[30000, 31500]], "service": 600
+    },
+    "delivery": {
+      "id": 202, "description": "Unload at supermarket receiving",
+      "location": [55.139886, 25.039453], "time_windows": [[31500, 34200]], "service": 420
+    }
+  }]
+}

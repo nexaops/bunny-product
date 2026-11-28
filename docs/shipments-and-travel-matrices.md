@@ -4,6 +4,8 @@ A Dubai supermarket expects eight totes of dairy before its morning receiving wi
 
 [Download the complete example JSON](../examples/supplier-to-store.json?raw=true). The order, facilities and appointment times are illustrative. The driving times and distances come from three locations in the Dubai demo’s saved OSRM car matrix, calculated on OpenStreetMap roads without live traffic. The example includes the matrix, so you can run it without a routing server. Road data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
+Only have map pins? [Run this same transfer from depot, supplier and store coordinates using OSRM](coordinates-to-osrm.md).
+
 ## 1. Enter one shipment with two stops
 
 Put one record in the top-level `shipments` list. This links the two stops so the same vehicle collects the goods before delivering them. The van starts empty, carries the goods between the supplier and store, then returns empty. With other orders on the route, the two stops can have other visits between them.

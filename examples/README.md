@@ -4,6 +4,8 @@
 
 [Supplier-to-store transfer](supplier-to-store.json) has a saved Dubai road matrix. [Follow the shipment and travel matrix walkthrough](../docs/shipments-and-travel-matrices.md).
 
+[Coordinate-only transfer](supplier-to-store-coordinates.json) · [Run with OSRM or generate a saved road matrix](../docs/coordinates-to-osrm.md).
+
 The two mixed-fleet examples below use synthetic orders and travel times, with the travel matrix
 included in the JSON. They model actual operational constraints without
 requiring a map service. To explore plans on real roads, use the public
