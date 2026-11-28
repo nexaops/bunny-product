@@ -1,23 +1,27 @@
 # Bunny by Nexa Ops
 
-**Give each driver a route that fits the van, the shift and the promises you made to customers.**
+**Route planning for supply chains, from the distribution center to the last mile.**
 
-A shop can only receive its delivery before noon. A driver has a return to collect on the way back. The chilled order needs the refrigerated van, and that van is already half full. Bunny plans those decisions together. Dispatch gets a stop-by-stop schedule for each vehicle and a list of orders that still need attention.
+A retailer needs its shelves replenished before the morning rush. A supplier has a chilled order ready for collection. Yesterday’s empty totes need a ride back to the depot. Which vehicle should take each load, in what order, and what will the day’s plan cost?
+
+Bunny helps distributors, retailers and third-party logistics providers answer those questions. Give Bunny the day’s orders, available vehicles and receiving windows. Bunny returns a route and schedule for each vehicle, the modeled transport cost, and the orders that still need a decision before dispatch.
 
 [Explore a day in Riyadh](https://bunny-dubai-500-shipments.nexaops.org/riyadh) · [Explore Dubai](https://bunny-dubai-500-shipments.nexaops.org/) · [Download Bunny](distribution/README.md)
 
 [![Explore the Dubai route map, with a different color for each vehicle](assets/dubai-500.png)](https://bunny-dubai-500-shipments.nexaops.org/)
 
-## What can you plan with Bunny?
+## Where Bunny fits in your operation
 
-| When dispatch hears… | How Bunny helps |
+| Distribution problem | What your planner can do with Bunny |
 |---|---|
-| “The receiving dock closes at noon.” | Schedule the start of the visit inside the receiving window, allowing time for setup and unloading within the driver’s shift. |
-| “It fits by weight, but there’s no space left.” | Check weight, volume, totes and chilled capacity together as the load changes at each stop. |
-| “Collect it here and take it to our other branch.” | Keep pickup and delivery on the same vehicle, in that order, alongside ordinary deliveries and returns. |
-| “Only one van can carry that order.” | Match work to vehicle equipment or driver qualifications, with each vehicle’s own shift, depot and travel limits. |
-| “A van is out and drivers have already left.” | Replan around the stops you have committed to. See which orders still fit and which need a dispatcher’s decision. |
-| “Is it worth sending another van?” | Compare plans using your vehicle, distance and driving-time costs. Set how long Bunny can spend looking for a better plan. |
+| Store replenishment | Schedule arrivals around each store’s receiving window. Allow time for unloading and keep the work within the driver’s shift. |
+| Supplier pickups and branch transfers | Assign collection and delivery to the same vehicle, with collection first. Combine transfers with other stops on the route. |
+| Cold-chain distribution | Reserve work for vehicles with the required equipment. Check chilled capacity alongside total weight, volume and tote space after each stop. |
+| Returns and reusable packaging | Plan a delivery and an empty-tote collection at the same stop. Account for the space those returns take on the way back. |
+| Last-mile parcel delivery | Assign orders across the fleet using delivery windows, driver qualifications and vehicle range. Review unassigned orders before releasing the plan. |
+| A vehicle goes out of service | Replan the remaining work around committed stops. See what the available vehicles can cover and which orders need another arrangement. |
+
+To evaluate a plan against your current operation, start with the same orders, vehicles and road data. Check which priority orders each plan covers, then compare vehicles used and modeled transport cost at comparable coverage.
 
 ## See a dispatch day on the map
 
@@ -33,7 +37,7 @@ These are median times across eight-thread benchmark runs with local road routin
 ## Try it with your team
 
 1. [Download Bunny for your computer](distribution/README.md). Each package includes sample orders and an offline guide.
-2. [Request a customer key from Nexa Ops](https://nexaops.io/#contact). Tell us the size of your fleet and the dispatch problem you want to try.
+2. [Request a customer key from Nexa Ops](https://nexaops.io/#contact). Tell us what you move, how many stops you serve and which constraint makes planning difficult.
 3. [Activate Bunny and run your first plan](distribution/ACTIVATION.md). Then try the [van-outage example](examples/README.md) to see how losing refrigerated capacity changes what you can deliver.
 
 **For developers and integration teams** · [Input fields and planning limits](docs/parameters.md) · [CLI and local API walkthrough](docs/getting-started.md) · [Sample requests](examples/README.md)
