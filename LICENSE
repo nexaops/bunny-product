@@ -1,0 +1,126 @@
+BUNNY EVALUATION LICENCE AGREEMENT
+
+Nexa Ops ("we", "us") licenses the Bunny software in this package ("the
+Software") to the organisation that received a customer key from us ("you").
+By installing or running the Software you accept this agreement. If you do not
+accept it, delete the package without running it.
+
+This agreement covers your permission to use the Software. The separate notices
+in the LICENSES folder cover third-party components and are not altered by it.
+
+1. WHAT YOU MAY DO
+
+We grant you a limited, non-exclusive, non-transferable, non-sublicensable and
+revocable licence to install and run the Software on computers you control, for
+the sole purpose of internally evaluating it for your own operations, for as
+long as the customer key we issue to you remains valid.
+
+You may plan with your own operational data. You may share the resulting plans
+and your findings inside your organisation.
+
+2. WHAT YOU MAY NOT DO
+
+You may not:
+
+ (a) copy or distribute the Software, or make it available to anyone outside
+     your organisation, whether or not for a fee;
+ (b) sublicense, rent, lease, sell, or offer the Software as a hosted or
+     managed service to any third party;
+ (c) modify, adapt, translate or create derivative works of the Software;
+ (d) reverse engineer, decompile or disassemble the Software, or otherwise try
+     to derive its source code, algorithms or internal structure, except to the
+     limited extent that applicable law expressly permits despite this clause;
+ (e) disable, bypass, tamper with, or interfere with the authorisation checks,
+     usage reporting or any other technical control in the Software, or operate
+     the Software against any authorisation service other than the one it was
+     built to contact;
+ (f) use the Software in live production dispatch, or for any purpose other
+     than evaluation, without a separate written commercial agreement with us;
+ (g) remove, obscure or alter any copyright, trademark or licence notice; or
+ (h) use the Software to build, train or improve a competing route planning or
+     optimisation product.
+
+3. YOUR CUSTOMER KEY
+
+Your customer key is confidential and issued to you alone. Keep it in a
+credential store and do not publish it, commit it to a repository, or share it
+outside your organisation. You are responsible for all use made with your key.
+Tell us promptly if you believe it has been exposed. We may replace or revoke a
+key that has been shared or exposed.
+
+4. USAGE ALLOWANCE AND AUTHORISATION
+
+The Software contacts our authorisation service before each solve. Your key
+carries an allowance we agree with you. Authorised attempts count against that
+allowance, including attempts that fail or are interrupted. We may vary your
+allowance, suspend it, or decline authorisation.
+
+5. WHAT THE SERVICE RECEIVES
+
+When the Software requests authorisation it sends counts describing the shape
+of your input and aggregate metrics describing the result. It does not send
+your locations, your task identifiers, or your routes. We use this information
+to operate the allowance, to support you, and to improve the Software.
+
+6. OWNERSHIP
+
+The Software is licensed, not sold. We and our licensors retain all right,
+title and interest in it, including all intellectual property rights. You get
+no rights other than those this agreement grants you expressly. Plans the
+Software produces from your data are yours.
+
+7. FEEDBACK
+
+If you send us suggestions or observations about the Software, we may use them
+without restriction and without owing you anything. You keep ownership of the
+underlying operational data you used.
+
+8. PUBLISHING RESULTS
+
+You may describe your evaluation internally without restriction. Please talk to
+us before publishing benchmark figures or comparisons externally, so that the
+build, settings and conditions are stated accurately alongside them.
+
+9. TERM AND TERMINATION
+
+This agreement runs until your key expires or is revoked, or until either of us
+ends it. It ends immediately if you breach section 2 or section 3. When it
+ends, stop using the Software and delete every copy of the package you hold.
+Sections 6, 7, 10, 11 and 12 survive.
+
+10. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. This is evaluation
+software. Its plans are modelled estimates produced by heuristic search, not
+dispatch instructions, and they are not guaranteed to be optimal, feasible in
+the field, or fit for any particular operation. You are responsible for
+reviewing any plan before acting on it.
+
+11. LIMITATION OF LIABILITY
+
+TO THE FULLEST EXTENT PERMITTED BY LAW, WE WILL NOT BE LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS OF
+PROFITS, REVENUE, DATA, GOODWILL OR BUSINESS INTERRUPTION, ARISING OUT OF OR
+RELATING TO THE SOFTWARE, HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY. OUR
+TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT WILL NOT
+EXCEED ONE HUNDRED US DOLLARS (USD 100). Nothing in this agreement excludes
+liability that cannot lawfully be excluded.
+
+12. GENERAL
+
+You may not assign this agreement without our written consent. If any provision
+is unenforceable, the rest remains in force. This agreement is the entire
+agreement between us about the Software and replaces any earlier understanding
+about it. Our failure to enforce a provision is not a waiver of it.
+
+This agreement is governed by the laws of [GOVERNING LAW — TO BE COMPLETED],
+and the courts of [VENUE — TO BE COMPLETED] have exclusive jurisdiction.
+
+You must comply with applicable export control and sanctions laws when using
+the Software.
+
+Contact: https://nexaops.io/#contact
+
+Copyright (c) 2026 Nexa Ops. All rights reserved.
