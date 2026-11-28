@@ -1,12 +1,18 @@
 # Repository contents and distribution
 
 This public repository presents Bunny by Nexa Ops. It contains product
-documentation, licensed CLI downloads and fictional example inputs. The demo image depicts a synthetic
+documentation and fictional example inputs. The demo image depicts a synthetic
 delivery plan; its road context is derived from OpenStreetMap.
 
-[Download Bunny](distribution/README.md). For commercial access, contact
-[Nexa Ops](https://nexaops.io/#contact). The downloadable package includes
-its applicable software licenses and third-party notices. Access terms and
-software license notices govern different things.
+Bunny is proprietary software. It is not open source. Evaluation packages are
+published as [GitHub Releases](https://github.com/nexaops/bunny-product/releases/latest)
+and are licensed under the [Bunny Evaluation Licence](LICENSE). For commercial
+access, contact [Nexa Ops](https://nexaops.io/#contact).
+
+Each package includes third-party notices in its `LICENSES` folder, covering
+the open-source components Bunny links against and the upstream VROOM work from
+which portions of Bunny are derived. Those notices govern the third-party
+components only; your permission to use Bunny is governed by the evaluation
+licence.
 
 Mapping attribution: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
