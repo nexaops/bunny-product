@@ -1,12 +1,12 @@
-# Bunny by Nexa Ops
+# Bunny by Nexa Ops · Vehicle route optimization for supply chains
 
 **Route planning for supply chains, from the distribution center to the last mile.**
 
 A retailer needs its shelves replenished before the morning rush. A supplier has a chilled order ready for collection. Yesterday’s empty totes need a ride back to the depot. Which vehicle should take each load, in what order, and what will the day’s plan cost?
 
-Bunny helps distributors, retailers and third-party logistics providers answer those questions. Give Bunny the day’s orders, available vehicles and receiving windows. Bunny returns a route and schedule for each vehicle, the modeled transport cost, and the orders that still need a decision before dispatch.
+Bunny is a pickup and delivery route planner for distributors, retailers and third-party logistics providers. It assigns orders across a fleet while respecting vehicle capacity, driver shifts and customer time windows. Give Bunny the day’s orders, available vehicles and receiving windows. Bunny returns a route and schedule for each vehicle, the modeled transport cost, and the orders that still need a decision before dispatch.
 
-[Explore a day in Riyadh](https://bunny-dubai-500-shipments.nexaops.org/riyadh) · [Explore Dubai](https://bunny-dubai-500-shipments.nexaops.org/) · [Download Bunny](distribution/README.md)
+[Explore the Dubai supplier-to-store route map](https://bunny-dubai-500-shipments.nexaops.org/transfer) · [Explore a day in Riyadh](https://bunny-dubai-500-shipments.nexaops.org/riyadh) · [Explore Dubai](https://bunny-dubai-500-shipments.nexaops.org/) · [Download Bunny](distribution/README.md)
 
 [![Explore the Dubai route map, with a different color for each vehicle](assets/dubai-500.png)](https://bunny-dubai-500-shipments.nexaops.org/)
 

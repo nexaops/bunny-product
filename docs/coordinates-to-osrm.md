@@ -4,6 +4,8 @@ You have the depot pin, the supplier’s loading entrance and the supermarket’
 
 This is the same [eight-tote dairy transfer](shipments-and-travel-matrices.md). The order is fictional. The checked example uses the Dubai road network with a car profile and traffic-free estimates. Use the entrances a driver can actually reach when substituting your own sites.
 
+[Explore the interactive Dubai transfer map with pickup and delivery times](https://bunny-dubai-500-shipments.nexaops.org/transfer).
+
 ## 1. Start with coordinates
 
 [Download the coordinate input](../examples/supplier-to-store-coordinates.json?raw=true) beside your [activated Bunny executable](../distribution/ACTIVATION.md). It already contains the shipment and vehicle. These are its three distinct locations in **longitude, latitude** order.

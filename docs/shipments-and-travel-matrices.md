@@ -6,6 +6,8 @@ A Dubai supermarket expects eight totes of dairy before its morning receiving wi
 
 Only have map pins? [Run this same transfer from depot, supplier and store coordinates using OSRM](coordinates-to-osrm.md).
 
+[Explore the interactive Dubai transfer map with pickup and delivery times](https://bunny-dubai-500-shipments.nexaops.org/transfer).
+
 ## 1. Enter one shipment with two stops
 
 Put one record in the top-level `shipments` list. This links the two stops so the same vehicle collects the goods before delivering them. The van starts empty, carries the goods between the supplier and store, then returns empty. With other orders on the route, the two stops can have other visits between them.
