@@ -6,9 +6,9 @@ A retailer needs its shelves replenished before the morning rush. A supplier has
 
 Bunny is a pickup and delivery route planner for distributors, retailers and third-party logistics providers. It assigns orders across a fleet while respecting vehicle capacity, driver shifts and customer time windows. Give Bunny the day’s orders, available vehicles and receiving windows. Bunny returns a route and schedule for each vehicle, the modeled transport cost, and the orders that still need a decision before dispatch.
 
-[Explore the Dubai supplier-to-store route map](https://bunny-dubai-500-shipments.nexaops.org/transfer) · [Explore a day in Riyadh](https://bunny-dubai-500-shipments.nexaops.org/riyadh) · [Explore Dubai](https://bunny-dubai-500-shipments.nexaops.org/) · [Download Bunny](distribution/README.md)
+[Explore the Dubai supplier-to-store route map](https://bunny.nexaops.io/transfer) · [Explore a day in Riyadh](https://bunny.nexaops.io/riyadh) · [Explore Dubai](https://bunny.nexaops.io/) · [Download Bunny](distribution/README.md)
 
-[![Explore the Dubai route map, with a different color for each vehicle](assets/dubai-500.png)](https://bunny-dubai-500-shipments.nexaops.org/)
+[![Explore the Dubai route map, with a different color for each vehicle](assets/dubai-500.png)](https://bunny.nexaops.io/)
 
 ## Where Bunny fits in your operation
 
@@ -35,8 +35,8 @@ We gave Bunny **500 fictional parcel orders and 50 available vans in each city**
 
 | City | Orders assigned | Vans dispatched | Time to plan, including road-matrix lookup |
 |---|---:|---:|---:|
-| [Riyadh](https://bunny-dubai-500-shipments.nexaops.org/riyadh) | 500 of 500 | 46 | 2.86 seconds |
-| [Dubai](https://bunny-dubai-500-shipments.nexaops.org/) | 500 of 500 | 43 | 2.39 seconds |
+| [Riyadh](https://bunny.nexaops.io/riyadh) | 500 of 500 | 46 | 2.86 seconds |
+| [Dubai](https://bunny.nexaops.io/) | 500 of 500 | 43 | 2.39 seconds |
 
 These are median times across eight-thread benchmark runs with local road routing and a one-second search budget. The benchmark used a development build. [Read the benchmark conditions and results](docs/benchmarks.md).
 

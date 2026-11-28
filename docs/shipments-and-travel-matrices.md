@@ -6,7 +6,7 @@ A Dubai supermarket expects eight totes of dairy before its morning receiving wi
 
 Only have map pins? [Run this same transfer from depot, supplier and store coordinates using OSRM](coordinates-to-osrm.md).
 
-[Explore the interactive Dubai transfer map with pickup and delivery times](https://bunny-dubai-500-shipments.nexaops.org/transfer).
+[Explore the interactive Dubai transfer map with pickup and delivery times](https://bunny.nexaops.io/transfer).
 
 ## 1. Enter one shipment with two stops
 

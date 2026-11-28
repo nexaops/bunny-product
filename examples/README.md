@@ -9,8 +9,8 @@
 The two mixed-fleet examples below use synthetic orders and travel times, with the travel matrix
 included in the JSON. They model actual operational constraints without
 requiring a map service. To explore plans on real roads, use the public
-[Dubai](https://bunny-dubai-500-shipments.nexaops.org/) or
-[Riyadh](https://bunny-dubai-500-shipments.nexaops.org/riyadh) demo.
+[Dubai](https://bunny.nexaops.io/) or
+[Riyadh](https://bunny.nexaops.io/riyadh) demo.
 
 | Scenario | What it demonstrates | Observed result |
 |---|---|---|

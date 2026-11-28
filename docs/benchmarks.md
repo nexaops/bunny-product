@@ -30,6 +30,6 @@ runs used the QS-4 benchmark build. Measure your licensed evaluation build
 on your hardware before setting a service target. These figures do not
 compare Bunny to another solver or predict savings for a live operation.
 
-Explore the recorded [Dubai plan](https://bunny-dubai-500-shipments.nexaops.org/)
-and [Riyadh plan](https://bunny-dubai-500-shipments.nexaops.org/riyadh).
+Explore the recorded [Dubai plan](https://bunny.nexaops.io/)
+and [Riyadh plan](https://bunny.nexaops.io/riyadh).
 Road data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
