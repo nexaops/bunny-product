@@ -1,0 +1,335 @@
+{
+  "vehicles": [
+    {
+      "id": 11,
+      "description": "Refrigerated van",
+      "start_index": 0,
+      "end_index": 0,
+      "capacity": [
+        70000,
+        420,
+        14,
+        8
+      ],
+      "skills": [
+        1,
+        2
+      ],
+      "time_window": [
+        28800,
+        39600
+      ],
+      "costs": {
+        "fixed": 1600,
+        "per_hour": 1800,
+        "per_km": 70
+      },
+      "max_distance": 35000,
+      "max_travel_time": 5800,
+      "max_tasks": 6
+    },
+    {
+      "id": 22,
+      "description": "City EV",
+      "start_index": 0,
+      "end_index": 0,
+      "capacity": [
+        28000,
+        160,
+        8,
+        0
+      ],
+      "skills": [
+        1
+      ],
+      "time_window": [
+        28800,
+        39600
+      ],
+      "costs": {
+        "fixed": 1000,
+        "per_hour": 1250,
+        "per_km": 30
+      },
+      "max_distance": 18500,
+      "max_travel_time": 4000,
+      "max_tasks": 4
+    }
+  ],
+  "jobs": [
+    {
+      "id": 101,
+      "description": "Neighborhood grocery delivery",
+      "location_index": 1,
+      "delivery": [
+        9000,
+        35,
+        2,
+        0
+      ],
+      "service": 120,
+      "setup": 45,
+      "skills": [
+        1
+      ],
+      "priority": 2,
+      "time_windows": [
+        [
+          29100,
+          32400
+        ]
+      ]
+    },
+    {
+      "id": 102,
+      "description": "Chilled pharmacy delivery",
+      "location_index": 3,
+      "delivery": [
+        8000,
+        26,
+        2,
+        2
+      ],
+      "service": 150,
+      "setup": 50,
+      "skills": [
+        2
+      ],
+      "priority": 6,
+      "time_windows": [
+        [
+          29500,
+          34200
+        ]
+      ]
+    },
+    {
+      "id": 103,
+      "description": "Parcel delivery and empty tote return",
+      "location_index": 2,
+      "delivery": [
+        12000,
+        70,
+        2,
+        0
+      ],
+      "pickup": [
+        4000,
+        32,
+        1,
+        0
+      ],
+      "setup": 45,
+      "service": 130,
+      "skills": [
+        1
+      ],
+      "priority": 3,
+      "time_windows": [
+        [
+          29600,
+          35500
+        ]
+      ]
+    },
+    {
+      "id": 104,
+      "description": "Scheduled retail replenishment",
+      "location_index": 6,
+      "delivery": [
+        14000,
+        80,
+        3,
+        0
+      ],
+      "setup": 45,
+      "service": 120,
+      "skills": [
+        1
+      ],
+      "priority": 1,
+      "time_windows": [
+        [
+          30400,
+          36800
+        ]
+      ]
+    }
+  ],
+  "shipments": [
+    {
+      "amount": [
+        8000,
+        35,
+        2,
+        1
+      ],
+      "pickup": {
+        "id": 201,
+        "location_index": 4,
+        "description": "Collect chilled transfer",
+        "service": 120,
+        "time_windows": [
+          [
+            29900,
+            33800
+          ]
+        ]
+      },
+      "delivery": {
+        "id": 202,
+        "location_index": 5,
+        "description": "Deliver chilled transfer",
+        "service": 120,
+        "time_windows": [
+          [
+            30900,
+            37800
+          ]
+        ]
+      },
+      "skills": [
+        2
+      ],
+      "priority": 5
+    }
+  ],
+  "matrices": {
+    "car": {
+      "durations": [
+        [
+          0,
+          475,
+          760,
+          570,
+          855,
+          1235,
+          855
+        ],
+        [
+          490,
+          0,
+          285,
+          475,
+          380,
+          760,
+          570
+        ],
+        [
+          775,
+          300,
+          0,
+          760,
+          475,
+          475,
+          285
+        ],
+        [
+          585,
+          490,
+          775,
+          0,
+          285,
+          665,
+          1045
+        ],
+        [
+          870,
+          395,
+          490,
+          300,
+          0,
+          380,
+          760
+        ],
+        [
+          1250,
+          775,
+          490,
+          680,
+          395,
+          0,
+          570
+        ],
+        [
+          870,
+          585,
+          300,
+          1060,
+          775,
+          585,
+          0
+        ]
+      ],
+      "distances": [
+        [
+          0,
+          3900,
+          6240,
+          4680,
+          7020,
+          10140,
+          7020
+        ],
+        [
+          3990,
+          0,
+          2340,
+          3900,
+          3120,
+          6240,
+          4680
+        ],
+        [
+          6330,
+          2430,
+          0,
+          6240,
+          3900,
+          3900,
+          2340
+        ],
+        [
+          4770,
+          3990,
+          6330,
+          0,
+          2340,
+          5460,
+          8580
+        ],
+        [
+          7110,
+          3210,
+          3990,
+          2430,
+          0,
+          3120,
+          6240
+        ],
+        [
+          10230,
+          6330,
+          3990,
+          5550,
+          3210,
+          0,
+          4680
+        ],
+        [
+          7110,
+          4770,
+          2430,
+          8670,
+          6330,
+          4770,
+          0
+        ]
+      ]
+    }
+  },
+  "options": {
+    "quality": 10,
+    "search_time_ms": 1000
+  }
+}

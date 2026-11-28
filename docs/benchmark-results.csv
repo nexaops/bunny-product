@@ -1,0 +1,17 @@
+city,threads,routing_mode,median_wall_seconds,parcels_assigned,median_modeled_cost,currency,repetitions
+Dubai,1,live,2.397505,500,4728.62,AED,3
+Dubai,1,frozen,1.052578,500,4728.62,AED,3
+Dubai,2,live,2.379052,500,4519.65,AED,3
+Dubai,2,frozen,1.059847,500,4519.65,AED,3
+Dubai,4,live,2.394904,500,4109.49,AED,3
+Dubai,4,frozen,1.065330,500,4109.49,AED,3
+Dubai,8,live,2.391605,500,3824.61,AED,3
+Dubai,8,frozen,1.079135,500,3824.61,AED,3
+Riyadh,1,live,2.874017,500,4736.69,SAR,3
+Riyadh,1,frozen,1.088266,500,4697.97,SAR,3
+Riyadh,2,live,2.893242,500,4697.97,SAR,3
+Riyadh,2,frozen,1.059083,500,4697.97,SAR,3
+Riyadh,4,live,2.902855,500,4059.92,SAR,3
+Riyadh,4,frozen,1.093068,500,4059.92,SAR,3
+Riyadh,8,live,2.858810,500,3910.96,SAR,3
+Riyadh,8,frozen,1.084763,500,3910.96,SAR,3
