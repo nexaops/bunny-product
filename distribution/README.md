@@ -21,8 +21,9 @@ On a Mac, **Apple menu → About This Mac** shows your chip or processor. Apple 
 
 ## Verify your download
 
-Each release publishes `SHA256SUMS` alongside the packages. Compare the
-checksum of the file you downloaded against the entry for your platform.
+Each release publishes [`SHA256SUMS`](https://github.com/nexaops/bunny-product/releases/latest/download/SHA256SUMS)
+alongside the packages. Compare the checksum of the file you downloaded
+against the entry for your platform.
 
 ```sh
 shasum -a 256 bunny-darwin-arm64.zip
