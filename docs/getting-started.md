@@ -6,7 +6,20 @@ Each package includes an offline USER-GUIDE.html. Internet access is required to
 
 ## macOS and Linux
 
-Open a terminal in the extracted package folder:
+Open a terminal in the extracted package folder.
+
+On macOS, clear the download quarantine flag first. macOS blocks programs
+downloaded through a browser unless they are signed with an Apple Developer
+certificate, and Bunny is not signed. Without this, the first command below is
+stopped with no explanation: either a dialog saying Apple could not verify the
+program, or a silent `Killed: 9` in the terminal. This is harmless on Linux and
+when the flag is absent.
+
+```bash
+xattr -c ./bunny
+```
+
+Then run:
 
 ```bash
 ./bunny --help

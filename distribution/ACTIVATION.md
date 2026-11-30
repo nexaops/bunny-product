@@ -7,6 +7,14 @@
 
 ### macOS or Linux
 
+On macOS, clear the download quarantine flag first. macOS blocks programs downloaded through a browser unless they are signed with an Apple Developer certificate, and Bunny is not signed. Without this, the next command is stopped with no explanation: either a dialog saying Apple could not verify the program, or a silent `Killed: 9` in the terminal. This command is harmless on Linux and when the flag is absent.
+
+```sh
+xattr -c ./bunny
+```
+
+Then run:
+
 ```sh
 ./bunny set key
 ./bunny license status
