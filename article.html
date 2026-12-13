@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3,468 orders, 20 cities · Bunny by Nexa Ops</title><style>*{box-sizing:border-box}body{font:17px/1.5 Arial,sans-serif;margin:0;color:#072f30;background:#e7efe8}article{background:white;padding:5%;margin:22px auto;max-width:885px}header{font-weight:bold;border-bottom:2px solid #147364;padding-bottom:14px;margin-bottom:22px;display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center}header span{font:bold 12px monospace;letter-spacing:.08em}h1,h2,h3{letter-spacing:-.035em;line-height:1.08;margin:0 0 .5em}h1{font-size:3em;max-width:12em}h2{font-size:2.2em}h3{font-size:1.4em;margin-top:1.2em}p,ul{margin:0 0 1em}blockquote{font-size:1.37em;line-height:1.34;color:#fff;background:#073c38;padding:1em;border-left:7px solid #8ce9a5;margin:1em 0}blockquote p{margin:0}a{color:#066352}table{font-size:.86em;width:100%;border-collapse:collapse;margin:1.2em 0;font-variant-numeric:tabular-nums}th{background:#0b4945;color:white;text-align:left}td,th{padding:.36em .5em;border-bottom:1px solid #d1ded5}tr:nth-child(even){background:#f0f6ef}li{margin:0 0 .35em}article>p:last-child{font-size:.88em;border-top:1px solid #a4bcb4;padding-top:10px}article:nth-child(2) table{font-size:.8em}
+@media screen and (max-width:700px){table{display:block;overflow:auto;white-space:nowrap}h1,h2{font-size:2em}article{margin:0 auto}}
+@page{size:A4;margin:16mm 17mm} @media print{body{font-size:10.6pt;line-height:1.43;background:white}article{margin:0;padding:0;break-before:page}article:first-child{break-before:auto}td,th{padding:.32em .4em}table{break-inside:avoid}header{font-size:12pt}a{color:inherit;text-decoration:none}article>p:last-child{color:#385b55}*{print-color-adjust:exact}}
+</style></head><body><article><header><a href="index.html">Bunny &nbsp; / &nbsp; Benchmark results</a><a href="index.html#methods">How we tested</a></header><h1>We routed 3,468 orders across 20 Gulf cities. What counts as a win?</h1>
+<p><em>By the Bunny team at Nexa Ops · 13 December 2026</em></p>
+<p>In Kuwait, Bunny came up with a delivery plan that cost 849.62 modeled units. VROOM came in at 849.75. Same orders. Same priority. The difference was 0.13.</p>
+<p>Would you change a dispatch operation for that?</p>
+<p>We probably wouldn’t. But a gap that small is a good way to start a conversation about routing benchmarks. How often a solver comes out ahead, how much it saves and how long it makes a dispatcher wait are three different questions.</p>
+<h2>First, make sure the orders made it onto a van</h2>
+<p>For an earlier experiment in Dubai and Riyadh, we gave three solvers 500 orders in each city. With 50 vans available, everyone covered everything. VROOM had the lowest modeled cost in both cities.</p>
+<p>Then we took ten vans away.</p>
+<p>With 40 vans, Bunny covered 495 orders in each city. VROOM covered 493. OR-Tools covered 485 in Dubai and 486 in Riyadh. Bunny also served more priority points. The figures are medians of three runs on each simulated day.</p>
+<p>Now the plans contained different orders. Comparing their price tags would have rewarded a solver for leaving work behind. We compared coverage and priority instead.</p>
+<h2>The 20-city test</h2>
+<p>For our next comparison, we used static travel times and distances from real Gulf road networks. We generated orders for five types of operation, including refrigerated fleets, two-depot distribution and pickups that had to happen before delivery.</p>
+<p>We ran the same problem through two versions of Bunny, VROOM and OR-Tools. Three runs per configuration in each of 20 cities gave us 240 plans. We replayed every plan with separate checking code.</p>
+<p>Each configuration served all <strong>3,468 orders</strong> and the same <strong>11,544 priority points</strong> per pass. We checked the task IDs too. That gave us a fair starting point for comparing the modeled cost of activating vehicles and paying for driving time and distance.</p>
+<p>Bunny came in below VROOM in <strong>14 of 20 cities</strong>. The median difference across all 20 was <strong>0.46%</strong> in Bunny’s favor.</p>
+<p>Here’s how the answer changes if a dispatcher needs a bigger margin before switching plans.</p>
+<table>
+<thead>
+<tr>
+<th>Minimum cost advantage over VROOM</th>
+<th align="right">Cities where Bunny cleared it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Any strictly lower cost</td>
+<td align="right">14 of 20</td>
+</tr>
+<tr>
+<td>More than 0.1%</td>
+<td align="right">12 of 20</td>
+</tr>
+<tr>
+<td>More than 0.5%</td>
+<td align="right">8 of 20</td>
+</tr>
+<tr>
+<td>More than 1%</td>
+<td align="right">4 of 20</td>
+</tr>
+</tbody></table>
+<p><img style="width:100%" src="cost-margins.png" alt="Bunny beat VROOM in 14 cities, eight by over 0.5% and four by over 1%."></p>
+<p>Our strongest group was two-depot distribution, where Bunny cost less in all four cities. VROOM won three of four tests with one-hour windows. Medina, a pickup and delivery case, was our largest loss at 2.05% above VROOM.</p>
+<p>One result surprised us. Bunny drove 0.75% farther at the median. When vehicles have different rates, the cheapest plan can send a less expensive van a little farther. If your operation pays a flat rate per kilometer, you should rerun the comparison with that rate.</p>
+<h2>How long does a dispatcher wait?</h2>
+<p>We changed how Bunny remembers possible places to insert a stop. When one route changes, the solver can reuse work it already did on other routes. We also gave it a way to stop some searches after repeated rounds without an improvement.</p>
+<p>On the same 20 cases, Bunny finished sooner than our previous version in every city. <strong>Median elapsed time fell 25.34%</strong> when we compared each city with itself. Modeled cost improved in five cities, stayed flat in 12 and rose slightly in three.</p>
+<p>Against VROOM, Bunny was faster in 11 cities and both faster and cheaper in nine. Against our OR-Tools configuration, Bunny had lower modeled cost in all 20 and used more CPU time. Bunny and VROOM had eight threads each, while OR-Tools ran one guided search. That difference matters if you pay for compute.</p>
+<h2>What happens when the orders change?</h2>
+<p>The first time we tested these road networks, our earlier solver beat VROOM on cost in 13 cities. Once we started using those cases for development, we needed a separate check.</p>
+<p>We generated new orders and reshuffled stops on ten of the same networks. We locked the inputs before tuning. Bunny came in below VROOM in seven of ten cases. Against our previous build, elapsed time fell 22.90% at the median, short of our 25% goal. We ran each configuration once per case, so this is an early signal.</p>
+<p>What would make this useful in your dispatch room? A missing van, a short receiving window, a refrigerated pickup halfway through the shift? <a href="https://demos.nexaops.io/">Try a scenario in the Bunny playground</a>.</p>
+<p><em>Study notes. Nexa Ops ran the comparisons locally on an Apple M5 Pro using simulated orders, static OSRM car tables and three-second search allowances. Wall time includes process startup and file handling. It excludes traffic, table generation and the public network. These are modeled costs. Your rates, fleet and computing environment will affect the result. Road data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via <a href="https://download.geofabrik.de/asia/gcc-states.html">Geofabrik</a>.</em></p>
+<p><a href="index.html#cities">Compare the cities</a> &nbsp; · &nbsp; <a href="Bunny-field-notes.pdf">Read the slides</a></p></article></body></html>
