@@ -16,10 +16,13 @@ Prefer to explore a finished plan? Open the [Dubai map](https://bunny.nexaops.io
 
 In Dubai and Riyadh, we simulated 500 orders per city. With 50 vans available, Bunny, VROOM and OR-Tools all covered every order. VROOM had the lowest modeled cost in both cities. With only 40 vans available, the plans covered different orders, so we compared service first.
 
-| Orders assigned with 40 vans | Bunny | VROOM | OR-Tools |
-|---|---:|---:|---:|
-| Dubai | 495 | 493 | 485 |
-| Riyadh | 495 | 493 | 486 |
+**Orders assigned out of 500 with 40 vans**
+
+| Solver | Dubai | Riyadh |
+|---|---:|---:|
+| Bunny | 495 | 495 |
+| VROOM | 493 | 493 |
+| OR-Tools | 485 | 486 |
 
 These are medians of three runs per solver on static road tables. The [benchmark article](https://nexaops.github.io/bunny-product/article.html) explains how we checked coverage and priority.
 
