@@ -1,49 +1,66 @@
 # Bunny by Nexa Ops · Vehicle route optimization for supply chains
 
-**Route planning for supply chains, from the distribution center to the last mile.**
+Bunny plans pickups and deliveries for distributors, retailers and logistics teams. Give it your orders, vehicles and delivery windows. It assigns stops to vehicles, checks capacity and driver shifts, and returns a route for each vehicle, the modeled fleet cost and any orders that still need a dispatcher’s decision.
 
-A retailer needs its shelves replenished before the morning rush. A supplier has a chilled order ready for collection. Yesterday’s empty totes need a ride back to the depot. Which vehicle should take each load, in what order, and what will the day’s plan cost?
+[Try the interactive playground](https://demos.nexaops.io/) · [Compare results across 20 cities](https://nexaops.github.io/bunny-product/) · [Download the evaluation CLI](distribution/README.md)
 
-Bunny is a pickup and delivery route planner for distributors, retailers and third-party logistics providers. It assigns orders across a fleet while respecting vehicle capacity, driver shifts and customer time windows. Give Bunny the day’s orders, available vehicles and receiving windows. Bunny returns a route and schedule for each vehicle, the modeled transport cost, and the orders that still need a decision before dispatch.
+[![Dubai dispatch plan showing vehicle routes and assigned deliveries](assets/dubai-500.png)](https://bunny.nexaops.io/)
 
-[Explore the Dubai supplier-to-store route map](https://bunny.nexaops.io/transfer) · [Explore a day in Riyadh](https://bunny.nexaops.io/riyadh) · [Explore Dubai](https://bunny.nexaops.io/) · [Download Bunny](distribution/README.md)
+## Try a dispatch problem in your browser
 
-[![Explore the Dubai route map, with a different color for each vehicle](assets/dubai-500.png)](https://bunny.nexaops.io/)
+In the [playground](https://demos.nexaops.io/), choose **UAE** and **Dubai — 120 stops with chilled deliveries**. Select **Load**, then **Optimize**. Check which vehicles carry the chilled orders and which stops have delivery windows.
+
+Prefer to explore a finished plan? Open the [Dubai map](https://bunny.nexaops.io/), the [Riyadh map](https://bunny.nexaops.io/riyadh) or a [supplier-to-store transfer](https://bunny.nexaops.io/transfer).
+
+## What happens when ten vans are unavailable?
+
+In Dubai and Riyadh, we simulated 500 orders per city. With 50 vans available, Bunny, VROOM and OR-Tools all covered every order. VROOM had the lowest modeled cost in both cities. With only 40 vans available, the plans covered different orders, so we compared service first.
+
+| Orders assigned with 40 vans | Bunny | VROOM | OR-Tools |
+|---|---:|---:|---:|
+| Dubai | 495 | 493 | 485 |
+| Riyadh | 495 | 493 | 486 |
+
+These are medians of three runs per solver on static road tables. The [benchmark article](https://nexaops.github.io/bunny-product/article.html) explains how we checked coverage and priority.
+
+## Cost and speed across 20 Gulf cities
+
+In a separate December 2026 development study, two versions of Bunny, VROOM and OR-Tools each served the same **3,468 simulated orders** per pass. Bunny had lower modeled cost than VROOM in **14 of 20 cities**, with a **0.46% median advantage**. VROOM cost less in three of the four cases with one-hour delivery windows.
+
+Bunny finished sooner than its previous build in all 20 cities. The median reduction in elapsed time was **25.34%** across the paired city comparisons. This local test used precomputed road tables. Actual results depend on your fleet, rates and hardware.
+
+[Explore every city and compare solvers](https://nexaops.github.io/bunny-product/#cities) · [Read how Nexa Ops ran the tests](https://nexaops.github.io/bunny-product/#methods)
 
 ## Where Bunny fits in your operation
 
-| Distribution problem | What your planner can do with Bunny |
+| Planning problem | What Bunny checks |
 |---|---|
-| Store replenishment | Schedule arrivals around each store’s receiving window. Allow time for unloading and keep the work within the driver’s shift. |
-| Supplier pickups and branch transfers | Assign collection and delivery to the same vehicle, with collection first. Combine transfers with other stops on the route. |
-| Cold-chain distribution | Reserve work for vehicles with the required equipment. Check chilled capacity alongside total weight, volume and tote space after each stop. |
-| Returns and reusable packaging | Plan a delivery and an empty-tote collection at the same stop. Account for the space those returns take on the way back. |
-| Last-mile parcel delivery | Assign orders across the fleet using delivery windows, driver qualifications and vehicle range. Review unassigned orders before releasing the plan. |
-| A vehicle goes out of service | Replan the remaining work around committed stops. See what the available vehicles can cover and which orders need another arrangement. |
+| Store replenishment | Receiving windows, unloading time and driver shifts |
+| Supplier transfers | The same vehicle collects and delivers each shipment, in that order |
+| Refrigerated deliveries | Vehicle eligibility and chilled capacity alongside weight and volume |
+| Returns | Space for empty totes collected on the way back |
+| A van goes out of service | Committed stops and the orders the remaining fleet can cover |
 
-To evaluate a plan against your current operation, start with the same orders, vehicles and road data. Check which priority orders each plan covers, then compare vehicles used and modeled transport cost at comparable coverage.
+## Evaluate Bunny with your own orders
 
-[Walk through a morning dispatch, from vehicle capacities and job windows to the finished route](docs/vehicles-and-jobs.md).
+The downloadable routing command-line tool (CLI) and local HTTP API require a customer key and internet access to authorize each solve. The [evaluation licence](LICENSE) covers internal evaluation. Production use requires a separate agreement.
 
-[Run a supplier-to-store transfer and see how road times become pickup and delivery appointments](docs/shipments-and-travel-matrices.md).
+1. [Request a key](https://nexaops.io/#contact) and tell us your daily order volume, fleet size and hardest planning constraint.
+2. [Download Bunny for macOS, Linux or Windows](distribution/README.md) and [activate your key](distribution/ACTIVATION.md).
+3. Run the [mixed-fleet and van-outage examples](examples/README.md). Compare the priority orders covered before comparing fleet cost.
 
-[Start with three map pins and plan the same transfer using OSRM road times](docs/coordinates-to-osrm.md).
+The [latest release](https://github.com/nexaops/bunny-product/releases/latest) includes an optional `--capacity-aware` routing search. The workforce scheduling preview is separate from this download.
 
-## See a dispatch day on the map
+## Developer guides
 
-We gave Bunny **500 fictional parcel orders and 50 available vans in each city**, using actual road networks. Open either map, select a van and zoom in to follow its stops.
+[CLI and local HTTP API](docs/getting-started.md) · [Input fields and planning limits](docs/parameters.md) · [Sample requests](examples/README.md)
 
-| City | Orders assigned | Vans dispatched | Time to plan, including road-matrix lookup |
-|---|---:|---:|---:|
-| [Riyadh](https://bunny.nexaops.io/riyadh) | 500 of 500 | 46 | 2.86 seconds |
-| [Dubai](https://bunny.nexaops.io/) | 500 of 500 | 43 | 2.39 seconds |
+- [Model vehicle capacities and delivery windows](docs/vehicles-and-jobs.md)
+- [Plan supplier pickups and store deliveries](docs/shipments-and-travel-matrices.md)
+- [Generate road times from coordinates using OSRM](docs/coordinates-to-osrm.md)
 
-These are median times across eight-thread benchmark runs with local road routing and a one-second search budget. The benchmark used a development build. [Read the benchmark conditions and results](docs/benchmarks.md).
+## About the Dubai and Riyadh maps
 
-## Try it with your team
+The recorded maps use a November 2026 development build with 500 simulated orders and 50 available vans per city. Both plans assigned every order. The median times were 2.39 seconds for Dubai and 2.86 seconds for Riyadh, including local road-table lookup. See the [November test conditions](docs/benchmarks.md).
 
-1. [Download Bunny for your computer](distribution/README.md). Each package includes sample orders and an offline guide.
-2. [Request a customer key from Nexa Ops](https://nexaops.io/#contact). Tell us what you move, how many stops you serve and which constraint makes planning difficult.
-3. [Activate Bunny and run your first plan](distribution/ACTIVATION.md). Then try the [van-outage example](examples/README.md) to see how losing refrigerated capacity changes what you can deliver.
-
-**For developers and integration teams** · [Input fields and planning limits](docs/parameters.md) · [CLI and local API walkthrough](docs/getting-started.md) · [Sample requests](examples/README.md)
+Road data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [Geofabrik](https://download.geofabrik.de/asia/gcc-states.html).
